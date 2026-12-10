@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Převodník sekund na minuty</title>
+</head>
+<body>
+ <p id="minuty"></p>
+<script>
+    
+    function Počet minut() {
+        let sekundy = Number(prompt("Zadej počet sekund:"));
+        let minuty = sekundy / 60;
+        document.getElementById("minuty").innerHTML = "Počet minut: " + minuty;
+    }
+</script>
+</body>
+</html>

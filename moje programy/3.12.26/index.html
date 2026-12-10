@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Recenze</title>
+    <script>
+        let pocet = 0;
+
+        function zmen(zmena) {
+            pocet = pocet + zmena;
+            if (pocet < 0) {
+                pocet = 0;
+            }
+            if (pocet > 5) {
+                pocet = 5;
+            }
+            let text = "";
+            for (let i = 0; i < pocet; i++) {
+                text = text + "★";
+            }
+            document.getElementById("hvezdicky").innerHTML = text;
+        }
+    </script>
+</head>
+<body>
+    <button type="button" onclick="zmen(-1)">-</button>
+    <button type="button" onclick="zmen(1)">+</button>
+    <p id="hvezdicky"></p>
+</body>
+</html>

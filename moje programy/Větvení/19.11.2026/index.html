@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="den" placeholder="den">
+<input id="mesic" placeholder="mesic">
+<input id="rok" placeholder="rok">
+<button onclick="zkontroluj()">OK</button>
+<p id="vysledek"></p>
+<script>
+function zkontroluj() {
+  let den = Number(document.getElementById("den").value);
+  let mesic = Number(document.getElementById("mesic").value);
+  let rok = Number(document.getElementById("rok").value);
+  let vyslo = false;
+
+  if (rok > 2026) {
+    vyslo = true;
+  } else if (rok == 2026) {
+    if (mesic > 11) {
+      vyslo = true;
+    } else if (mesic == 11) {
+      if (den >= 19) {
+        vyslo = true;
+      }
+    }
+  }
+
+  if (vyslo) {
+    document.getElementById("vysledek").innerHTML = "vyslo";
+  } else {
+    document.getElementById("vysledek").innerHTML = "nevyslo";
+  }
+}
+</script>
+</body>
+</html>

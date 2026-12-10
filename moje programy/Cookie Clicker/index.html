@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Clicker</title>
+    <style>
+        #cookie {
+            font-size: 150px;
+            cursor: pointer;
+            user-select: none;
+            display: inline-block;
+            transition: transform 0.1s;
+        }
+        #cookie:active {
+            transform: scale(0.9);
+        }
+    </style>
+</head>
+<body>
+    <p>Cookie Clicker je jednoduchá hra, kde klikáním na sušenku získáváte body. Můžete také nakupovat vylepšení, která zvyšují počet bodů za kliknutí.</p>
+    <div id="cookie">🍪</div>
+    <p>Počet bodů: <span id="score">0</span></p>
+    <script>
+        let score = 0;
+        const scoreElement = document.getElementById('score');
+        const cookie = document.getElementById('cookie');
+
+        cookie.addEventListener('click', () => {
+            score++;
+            scoreElement.textContent = score;
+        });
+        
+        
+    </script>
+</body>
+</html>

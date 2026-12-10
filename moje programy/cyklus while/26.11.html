@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <title>Hádej písmeno</title>
+</head>
+<body>
+<p id="r"></p>
+<script>
+let i = "";
+let text = "";
+while (i !== "D") {
+  i = prompt("Hádej písmeno:");
+  if (i !== "D") text += i + " - špatně<br>";
+}
+document.getElementById("r").innerHTML = text + i + " - správně";
+  </script>
+</body>
+</html>
