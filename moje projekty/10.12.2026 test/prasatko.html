@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prasatko</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+
+<script>
+let cena = Number(prompt("zadej cenu veci:"));
+let vklad = Number(prompt("zadej mesicni vklad:"));
+
+let nasetreno = 0;
+let mesic = 0;
+
+while (nasetreno < cena) {
+    mesic++;
+    nasetreno = nasetreno + vklad;
+
+    if (mesic % 3 == 0) {
+        nasetreno = nasetreno + 100;
+        document.getElementById("vysledek").innerHTML += "Mesic " + mesic + ": " + nasetreno + " Kc (babicka)<br>";
+    } else {
+        document.getElementById("vysledek").innerHTML += "Mesic " + mesic + ": " + nasetreno + " Kc<br>";
+    }
+}
+</script>
+</body>
+</html>

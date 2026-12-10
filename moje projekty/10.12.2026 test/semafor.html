@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semafor</title>
+</head>
+<body>
+    <div id="semafor" style="width: 150px; height: 150px; background-color: gray;"></div>
+
+<button onclick="
+pocet++;
+
+if (barva == 0) {
+    document.getElementById('semafor').style.backgroundColor = 'red';
+} else if (barva == 1) {
+    document.getElementById('semafor').style.backgroundColor = 'orange';
+} else {
+    document.getElementById('semafor').style.backgroundColor = 'green';
+}
+
+barva++;
+
+if (barva == 3) {
+    barva = 0;
+}
+
+document.getElementById('vysledek').innerHTML = 'pocet prepnuti: ' + pocet;
+">dalsi</button>
+
+<p id="vysledek">pocet prepnuti: 0</p>
+
+<script>
+let barva = 0;
+let pocet = 0;
+</script>
+</body>
+</html>

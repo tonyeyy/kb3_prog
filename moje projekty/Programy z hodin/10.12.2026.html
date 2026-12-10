@@ -1,0 +1,23 @@
+<input type="number" id="cislo">
+<button onclick="overit()">Ověřit</button>
+
+<p id="vysledek"></p>
+
+<script>
+let cislo = Number(document.getElementById("cislo").value);
+let prvocislo = true;
+
+for (let i = 2; i < cislo; i++) {
+    if (cislo % i == 0) {
+        prvocislo = false;
+    }
+}
+
+if (cislo < 2) {
+    document.getElementById("vysledek").innerHTML = "Není prvočíslo";
+} else if (prvocislo == true) {
+    document.getElementById("vysledek").innerHTML = "Je prvočíslo";
+} else {
+    document.getElementById("vysledek").innerHTML = "Není prvočíslo";
+}
+</script>   
